@@ -185,7 +185,3 @@ DocuMind follows a Retrieval-Augmented Generation (RAG) architecture.
 - Improved document retrieval and ranking.
 - User authentication and document management.
 - Export chat responses.
-
-## License
-
-This project is developed for educational and learning purposes.
